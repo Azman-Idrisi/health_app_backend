@@ -1,0 +1,203 @@
+Mobile Developer Intern Technical Challenge
+Company Overview
+
+You're working with HealthReach, a tech startup that helps community health organizations (rural clinics, mobile health units, and health NGOs) conduct health screenings and wellness programs in remote areas across India.
+
+The Challenge
+Background
+
+HealthReach's mobile health workers often travel to remote villages and areas with poor or no internet connectivity to conduct:
+
+Basic health screenings (blood pressure, weight, height, temperature)
+
+Wellness surveys and health questionnaires
+
+Vaccination record updates
+
+Health education program attendance tracking
+
+Current Problems
+
+Poor User Experience: Health workers struggle with complicated app flows during fieldwork.
+
+No Offline Support: App becomes useless without internet, causing data loss.
+
+Data Sync Issues: When connection returns, data doesn't sync properly with the main system.
+
+Time Wasted: Workers have to re-enter data multiple times.
+
+Goal
+
+Design a mobile app that works seamlessly offline and has an intuitive user flow for field health workers.
+
+Task
+Design
+
+HealthTracker Mobile – a field data collection app for health workers
+
+Core Features Needed
+
+Patient Registration: name, age, village, contact info
+
+Health Screening Forms: blood pressure, weight, symptoms checklist
+
+Vaccination Records: vaccine type, date administered, next due date
+
+Daily Summary: number of people screened, villages visited
+
+Data Sync: upload collected data when internet is available
+
+Real-World Scenarios
+
+Health worker visits 3-5 remote villages per day
+
+Each village visit: 20-100 people screened
+
+Internet available only when returning to base (evening)
+
+Workers use basic Android/iOS phones (limited storage/processing power; think 2012–2015 phones)
+
+Multiple workers sync data to the same central system
+
+Some workers are not very tech-savvy
+
+Two Main Problems to Solve
+1. Seamless User Experience & Flow (50%)
+
+Design an intuitive mobile app flow that:
+
+Simple Navigation: Easy for health workers with basic smartphone skills
+
+Quick Data Entry: Fast screening process (under 2 minutes per person)
+
+Error Prevention: Minimize chances of wrong data entry
+
+Progress Tracking: Workers can see their daily progress
+
+Clear Visual Feedback: Shows what's completed, what's pending, sync status
+
+Considerations:
+
+How does a worker start their day?
+
+What's the fastest way to register a new patient?
+
+How do they know if data is saved properly?
+
+What happens if they accidentally close the app?
+
+How do they review their work at end of day?
+
+2. Smart Offline Capabilities (50%)
+
+Design offline functionality that:
+
+Works Without Internet: Full app functionality in remote areas
+
+Local Data Storage: Safely stores all collected data offline
+
+Smart Sync Strategy: Efficiently uploads data when connection returns
+
+Conflict Resolution: Handles multiple workers syncing similar data
+
+Storage Management: Works on phones with limited storage
+
+Considerations:
+
+How much data can be stored locally?
+
+What happens if phone battery dies during data collection?
+
+How do you sync data without duplicating records?
+
+What if two workers register the same patient?
+
+How do you prioritize which data syncs first?
+
+Deliverables
+
+UI/UX Design & User Flow
+Create mockups/wireframes showing:
+
+App screens and navigation flow
+
+Key user journeys (patient registration → screening → completion)
+
+Offline status indicators
+
+Data sync process screens
+
+Error handling and feedback messages
+
+Tools: Figma, or hand-drawn sketches (photographed clearly)
+
+Video Demo & Explanation (5–10 minutes)
+Record a video explaining:
+
+Walk through your UI design and user flow
+
+Demonstrate how offline functionality works
+
+Explain your sync strategy and conflict resolution
+
+Show how you handle edge cases (low storage, app crashes, etc.)
+
+Justify your design decisions and trade-offs
+
+Local data storage strategy (database/storage method)
+
+Performance optimization for basic Android/iOS phones
+
+Security considerations for health data
+
+Evaluation Criteria
+
+User Experience Design (25%): Intuitive flow, easy navigation, clear feedback
+
+UI Design Quality (25%): Clean, functional, appropriate for target users
+
+Offline Architecture (25%): Smart storage, reliable sync, conflict handling
+
+Technical Feasibility (15%): Realistic implementation, performance considerations
+
+Communication (10%): Clear explanation of decisions and reasoning
+
+Key Questions to Address
+
+How do you ensure data isn't lost even if the app crashes?
+
+What's your strategy for handling slow/unstable internet connections?
+
+How do you make the app usable for workers with limited smartphone experience?
+
+What happens when phone storage is almost full?
+
+How do you prevent duplicate patient records across different workers?
+
+Submission Requirements
+
+Submit all files in a Google Drive folder (make sure it's accessible)
+
+Required Files:
+
+UI mockups/wireframes (PDF or image files)
+
+Link to your video explanation
+
+Optional:
+
+Interactive prototype (if created)
+
+Deadline: 26th September 2025, 9 PM ADT
+
+Important Notes
+
+Focus on simplicity: Health workers need apps that "just work" in challenging conditions
+
+Think mobile-first: Design for small screens and touch interactions
+
+Consider real constraints: Limited internet, basic phones, non-tech-savvy users
+
+Health data is sensitive: Consider privacy and security
+
+Show how you balance great user experience with technical reliability, especially offline
